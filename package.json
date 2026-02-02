@@ -1,0 +1,15 @@
+{
+  "name": "plantillas",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "json-server --watch ../plantillas/src/db.json --port 3000"
+  },
+  "devDependencies": {
+    "vite": "^7.2.4"
+  }
+}

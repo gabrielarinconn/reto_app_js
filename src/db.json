@@ -1,0 +1,56 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Admin User",
+            "email": "admin@riwi.com",
+            "password": "admin",
+            "role": "admin"
+        },
+        {
+            "id": 2,
+            "name": "Normal User",
+            "email": "user@riwi.com",
+            "password": "user",
+            "role": "user"
+        }
+    ],
+    "products": [
+        {
+            "id": 1,
+            "name": "Burger Master",
+            "price": 15000,
+            "category": "Fast Food",
+            "image": "https://placehold.co/200"
+        },
+        {
+            "id": 2,
+            "name": "Pizza Pepperoni",
+            "price": 20000,
+            "category": "Fast Food",
+            "image": "https://placehold.co/200"
+        },
+        {
+            "id": 3,
+            "name": "Cesar Salad",
+            "price": 12000,
+            "category": "Salad",
+            "image": "https://placehold.co/200"
+        },
+        {
+            "id": 4,
+            "name": "Coke Zero",
+            "price": 5000,
+            "category": "Drinks",
+            "image": "https://placehold.co/200"
+        },
+        {
+            "id": 5,
+            "name": "Water",
+            "price": 3000,
+            "category": "Drinks",
+            "image": "https://placehold.co/200"
+        }
+    ],
+    "orders": []
+}
